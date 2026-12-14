@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**jo-david14/jo-david14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jonathan David Manga
 
-Here are some ideas to get you started:
+### Data · Économie · Développement web
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Je m’intéresse à la manière dont la donnée et le numérique peuvent éclairer les décisions et répondre à des besoins concrets.*
+
+[LinkedIn](https://www.linkedin.com/in/jonathan-david-manga-972b56333) · [GitHub](https://github.com/jo-david14)
+
+</div>
+
+---
+
+## À propos
+
+Je travaille sur des projets à la croisée de l’analyse de données, de l’économie et du développement d’applications. J’aime transformer des données en outils lisibles et utiles : tableaux de bord, visualisations et produits numériques.
+
+## Projets sélectionnés
+
+- **[InvestSN](https://github.com/jo-david14/investSN)** — Tableau de bord de données économiques et territoriales consacré au Sénégal, avec indicateurs régionaux et assistant IA.
+- **[CampusCollab](https://github.com/jo-david14/campus-collab)** — Plateforme collaborative pour le partage de ressources et l’organisation du travail étudiant.
+- **[Prédiction des trajets de taxi](https://github.com/jo-david14/Prediction-des-trajets)** — Projet de prédiction appliqué aux trajets de taxis à New York.
+
+## Outils et technologies
+
+**Développement :** TypeScript, JavaScript, React, Next.js  
+**Données :** Python, R, SQL, Supabase  
+**Visualisation :** Recharts, Streamlit
+
+## Contact
+
+Pour échanger autour de la data, de l’économie ou de projets numériques, retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jonathan-david-manga-972b56333).
